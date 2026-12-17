@@ -1,0 +1,638 @@
+Build a Premium Interactive Digital Naming Ceremony Invitation Website
+
+Act as a senior frontend developer, UI/UX designer and creative animation engineer.
+
+I want you to build a beautiful, premium, interactive, mobile-responsive digital invitation website for an Indian baby girl's naming ceremony.
+
+This should NOT look like a normal business website or a basic invitation template. It should feel like a premium digital wedding invitation, with elegant animations, beautiful typography, interactive elements and a memorable user experience.
+
+The website will be shared with relatives through WhatsApp.
+
+IMPORTANT: Before starting development, inspect the existing project directory and available image assets. Understand the assets before implementing the design. Do not generate the website as a single static image. Everything must be implemented as a real, functional website.
+
+---
+
+1. PROJECT REQUIREMENTS
+
+Build a completely frontend-only static website.
+
+Technology stack
+
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion for animations
+- HTML Canvas for the scratch-card interaction
+- Lucide React for icons where necessary
+
+Use clean, reusable React components.
+
+Strict restrictions
+
+- NO backend.
+- NO database.
+- NO Supabase.
+- NO Firebase.
+- NO authentication.
+- NO admin dashboard.
+- NO RSVP functionality.
+- NO guest attendance collection.
+- NO contact forms.
+- NO APIs requiring a server.
+- NO unnecessary dependencies.
+
+The entire website must work as a static frontend application.
+
+2. EVENT INFORMATION
+
+Use the following event details throughout the website.
+
+Event: Naming Ceremony
+
+Parents: Vinayak & Sangeetha
+
+Date: Sunday, 3 January 2027
+
+Time: 12:00 PM – 3:00 PM IST
+
+Venue: M.M Resort, Gorte, Bhatkal, Karnataka, India.
+
+Important:
+
+- Do NOT display the baby's name anywhere before the reveal time.
+- The baby's name should only appear after 3 January 2027 at exactly 12:00 PM IST.
+- Do not invent or display additional family names.
+- Do not add fake event information.
+
+Create a centralized configuration file so I can easily update the event details, baby's name, image paths, QR code and music URL later.
+
+3. DESIGN DIRECTION
+
+The website should have a premium, elegant, feminine and luxurious aesthetic.
+
+Colour palette
+
+- Blush pink
+- Soft pastel pink
+- Ivory / cream
+- Champagne gold
+- Rose gold
+- Warm white
+
+Visual elements
+
+- Beautiful roses and floral decorations.
+- Delicate butterflies.
+- Tiny golden sparkles.
+- Subtle hearts.
+- Elegant borders and ornamental dividers.
+- Soft glowing effects.
+- Premium envelope and invitation-card aesthetics.
+
+Typography
+
+Use a combination of:
+
+- Elegant serif fonts for headings.
+- Beautiful cursive/script typography for special text.
+- Clean sans-serif fonts for event information.
+
+Use Google Fonts or another suitable online font source, with sensible fallback fonts.
+
+Avoid:
+
+- Overly childish cartoon designs.
+- Excessive animations.
+- Cheap-looking gradients.
+- Excessive shadows.
+- Cluttered layouts.
+- Huge amounts of text.
+
+The design must feel premium and carefully composed.
+
+4. SECTION ONE — ANIMATED ENVELOPE OPENING
+
+This is the first screen visitors must see.
+
+Create a beautiful full-screen opening experience.
+
+Initial appearance
+
+- Soft blush-pink background.
+- Elegant floral decorations around the edges.
+- A premium pink envelope in the center.
+- A beautiful golden wax seal.
+- Subtle floating golden particles.
+- Delicate butterflies or flower animations.
+
+Display:
+
+"A Beautiful Little Blessing Awaits..."
+
+Below the envelope, show:
+
+"An invitation from Vinayak & Sangeetha"
+
+Button:
+
+"OPEN YOUR INVITATION"
+
+Envelope interaction
+
+When the visitor clicks the button:
+
+1. The golden wax seal should animate and break/open.
+2. The envelope flap should rotate open.
+3. An elegant invitation card should slide out.
+4. The card should smoothly transition into the main invitation website.
+5. Start background music if the browser permits playback after this user interaction.
+
+Use Framer Motion or CSS animations.
+
+Make this animation smooth and premium.
+
+The animation should work on mobile and desktop.
+
+Add a replay option only if it fits the design without cluttering the interface.
+
+5. SECTION TWO — PARENTS' INVITATION
+
+Create an elegant invitation section.
+
+Use the following text:
+
+"With hearts full of joy and gratitude..."
+
+"A tiny bundle of joy has brought endless happiness into our lives.
+
+As we prepare to give our little princess her beautiful name, we would be delighted to have you join us and shower her with your love and blessings."
+
+Display prominently:
+
+"Vinayak & Sangeetha"
+
+Below:
+
+"Together with our families, we warmly invite you to celebrate this beautiful occasion."
+
+Use elegant typography, floral decorations and subtle entrance animations.
+
+Do not reveal the baby's name in this section.
+
+6. SECTION THREE — INTERACTIVE GOLDEN SCRATCH CARD
+
+This is one of the most important features of the website.
+
+I have only ONE actual baby photograph. Use the supplied photograph. Do not generate additional baby photos or replace the original photograph with AI-generated images.
+
+Create an elegant scratch-to-reveal interaction.
+
+Initial appearance
+
+Display a beautiful scratch card in the center of the section.
+
+The card should have:
+
+- A luxurious metallic golden scratch-off surface.
+- Subtle gold texture.
+- Elegant decorative borders.
+- Soft shadows.
+- Small sparkles.
+- A premium scratch-card appearance.
+
+Text on the scratch card:
+
+"A Little Surprise Awaits You!"
+
+"Scratch here to meet our little princess."
+
+Scratch interaction
+
+The user should be able to:
+
+- Scratch using their finger on mobile.
+- Scratch using their mouse on desktop.
+- Gradually remove the golden coating.
+- Reveal the actual baby photograph underneath.
+
+Technical implementation:
+
+- Use HTML Canvas.
+- Place the actual photograph underneath the canvas.
+- Use destination-out compositing to erase the scratch layer.
+- Detect the percentage of scratched area.
+- Once approximately 45–55% of the card is scratched, automatically clear the remaining golden layer with a smooth animation.
+- Reveal the complete photograph.
+- Disable further scratching after the reveal.
+
+Important:
+
+- Ensure touch events work properly on Android and iOS.
+- Prevent accidental page scrolling while scratching the card.
+- Use a responsive canvas that scales correctly.
+- Avoid lag on budget Android phones.
+- Do not make the scratch layer too difficult to remove.
+
+Add a beautiful reveal animation when the photograph becomes fully visible.
+
+Use only the actual supplied baby photo.
+
+7. SECTION FOUR — NAMING CEREMONY DETAILS
+
+Create a beautiful event-details section.
+
+Display:
+
+"YOU ARE CORDIALLY INVITED"
+
+"NAMING CEREMONY"
+
+"Sunday, 3 January 2027"
+
+"12:00 PM – 3:00 PM"
+
+"M.M Resort"
+
+"Gorte, Bhatkal, Karnataka"
+
+Use:
+
+- Elegant date typography.
+- Beautiful calendar icon.
+- Location icon.
+- Gold decorative separators.
+- Subtle scroll-triggered animations.
+
+The event date and timings must always be visible in this section.
+
+Do not rely on the countdown alone to communicate the event details.
+
+8. SECTION FIVE — LIVE COUNTDOWN AND BABY NAME REVEAL
+
+This feature must be implemented carefully.
+
+Before the reveal time, display a beautiful countdown section.
+
+Heading:
+
+"THE BIG REVEAL AWAITS!"
+
+Supporting text:
+
+"Her beautiful name will be revealed in..."
+
+Display a live countdown with:
+
+- Days
+- Hours
+- Minutes
+- Seconds
+
+Exact reveal time
+
+3 January 2027, 12:00 PM IST.
+
+Use the timezone Asia/Kolkata.
+
+Do not depend on the visitor's local timezone.
+
+Use a reliable JavaScript date calculation based on the absolute event timestamp.
+
+Before the reveal
+
+Show the live countdown.
+
+The baby's name must not be displayed visually.
+
+At and after the reveal time
+
+At exactly 12:00 PM IST:
+
+1. Hide the countdown.
+2. Trigger a beautiful golden celebration animation.
+3. Display:
+
+"And Her Name Is..."
+
+4. Reveal the baby's name using large, elegant typography.
+5. Animate the name with a premium golden glow, sparkles and flower/confetti effects.
+
+Only display her name after the reveal.
+
+Do not show any additional description, message or paragraph after the name.
+
+Configuration
+
+Create a central configuration variable:
+
+BABY_NAME = "REPLACE_WITH_BABY_NAME"
+
+I will update this value myself.
+
+Important technical note: Since this is a frontend-only website, the name cannot be securely hidden from someone inspecting the JavaScript source. The requirement is to hide it from the normal visitor experience until the scheduled reveal.
+
+Also ensure:
+
+- The countdown works after page refresh.
+- The name remains revealed after the event.
+- The timer does not depend on the browser remaining open.
+- The reveal works correctly for visitors in different timezones.
+
+9. SECTION SIX — VENUE, GOOGLE MAPS AND LOCATION QR CODE
+
+Create a premium location section.
+
+Display:
+
+"CELEBRATE WITH US"
+
+"M.M Resort"
+
+"Gorte, Bhatkal, Karnataka, India"
+
+"Sunday, 3 January 2027"
+
+"12:00 PM – 3:00 PM"
+
+Google Maps
+
+Embed a responsive Google Maps view for the venue, if a reliable location can be identified.
+
+Also include a prominent button:
+
+"GET DIRECTIONS"
+
+When clicked, open Google Maps in a new tab or the Google Maps app.
+
+Use a Google Maps directions URL based on the venue's address or verified coordinates.
+
+Do not invent coordinates or claim an exact map pin without verification.
+
+QR code
+
+I have supplied an original location QR code image.
+
+Use that exact QR code.
+
+Do not generate a replacement QR code.
+
+Display it inside a beautiful white card with a subtle gold border.
+
+Add text:
+
+"SCAN TO FIND THE VENUE"
+
+Make sure:
+
+- The QR code remains sharp.
+- It is not cropped.
+- It has sufficient white space around it.
+- It can be scanned directly from another phone.
+- It is responsive without losing quality.
+
+The Get Directions button must work independently of the QR code.
+
+If the supplied QR code is currently part of a screenshot, inspect and crop the original QR code carefully while preserving its complete scanning area.
+
+10. BACKGROUND MUSIC
+
+I want background music, but I do NOT want to download an MP3 file or bundle audio into the project.
+
+Use an externally hosted music file through a configurable HTTPS audio URL.
+
+Create a central configuration variable:
+
+MUSIC_URL = "PASTE_DIRECT_AUDIO_URL_HERE"
+
+Requirements:
+
+- Do not download music.
+- Do not store music files in the project.
+- Do not bundle music into the Vite build.
+- Use the HTML Audio API.
+- Music should start when the visitor clicks "OPEN YOUR INVITATION".
+- Add a floating music control button.
+- Allow visitors to mute/unmute music.
+- Keep music playing while navigating through the page sections.
+- Avoid restarting music unnecessarily.
+- Handle audio loading errors gracefully.
+
+Important:
+Modern browsers may block autoplay with sound without user interaction. Use the opening button as the user interaction that initiates playback.
+
+Do not use YouTube or Spotify embeds as the main background music implementation.
+
+Do not assume an arbitrary music URL is a direct playable audio stream. Make sure the configured URL supports browser playback and appropriate cross-origin access.
+
+If no music URL is configured, the website should still work perfectly without music.
+
+11. FINAL SECTION — CLOSING INVITATION
+
+Create a beautiful closing section.
+
+Suggested text:
+
+"Your presence and blessings will make this day even more special."
+
+"With love,
+
+Vinayak & Sangeetha"
+
+Use subtle floral animations and elegant typography.
+
+No forms, no RSVP, no guest messages and no additional interactive features here.
+
+12. RESPONSIVE DESIGN
+
+Mobile responsiveness is extremely important.
+
+Most visitors will open this website through WhatsApp on Android phones.
+
+Optimize for:
+
+- Small Android phones.
+- Large Android phones.
+- iPhones.
+- Tablets.
+- Desktop screens.
+
+Requirements:
+
+- Mobile-first layout.
+- No horizontal scrolling.
+- No overflowing text.
+- No broken animations.
+- Scratch card must work with touch.
+- Buttons must be easy to tap.
+- QR code must remain scannable.
+- Correct image aspect ratios.
+- Good spacing on small screens.
+- Responsive typography.
+- Smooth scrolling.
+
+Test the layout at approximately:
+
+- 360px width.
+- 390px width.
+- 430px width.
+- 768px width.
+- 1024px width.
+- 1440px width.
+
+13. PERFORMANCE AND ACCESSIBILITY
+
+The website should be lightweight and fast.
+
+Requirements:
+
+- Optimize the baby photograph without making it blurry.
+- Lazy-load images where appropriate.
+- Avoid unnecessary animation libraries.
+- Respect prefers-reduced-motion.
+- Ensure readable text contrast.
+- Use accessible button labels.
+- Avoid unnecessary JavaScript execution.
+- Clean up timers, animation loops and event listeners.
+- Ensure the website works on modern Chrome, Safari and mobile browsers.
+
+Use lightweight CSS animations wherever possible.
+
+14. PROJECT STRUCTURE
+
+Use a clean project structure similar to:
+
+src/
+components/
+EnvelopeOpening.jsx
+InvitationIntro.jsx
+ScratchCard.jsx
+EventDetails.jsx
+CountdownReveal.jsx
+LocationSection.jsx
+MusicController.jsx
+ClosingSection.jsx
+FloatingDecorations.jsx
+
+config/
+invitation.js
+
+hooks/
+useCountdown.js
+useAudio.js
+
+assets/
+styles/
+
+App.jsx
+main.jsx
+
+public/
+images/
+baby-photo.jpg
+location-qr.png
+
+Do not create unnecessary components or files.
+
+Keep all editable event details in one centralized configuration file.
+
+Use the exact supplied photograph and QR code. If the supplied files have different names, identify them and update the references accordingly.
+
+15. CENTRAL CONFIGURATION
+
+Create a configuration file containing editable values for:
+
+- Parents' names.
+- Baby's name.
+- Event title.
+- Event date.
+- Event start time.
+- Event end time.
+- Timezone.
+- Venue name.
+- Venue address.
+- Google Maps directions URL.
+- Baby photograph path.
+- QR code image path.
+- External music URL.
+
+I should be able to update these details without searching through multiple React components.
+
+16. HOSTING AND PRODUCTION BUILD
+
+This is a static website.
+
+Configure Vite so that it can generate a production build.
+
+The command:
+
+npm run build
+
+Must generate a working dist folder.
+
+Requirements:
+
+- No server-side rendering.
+- No backend server.
+- No environment variables required for basic functionality.
+- No server-dependent features.
+- Correct asset paths.
+- The website must work when deployed to Vercel, Netlify or Cloudflare Pages.
+
+Provide a README.md containing:
+
+- How to install dependencies.
+- How to run the development server.
+- How to update the baby's name.
+- How to replace the photograph.
+- How to replace the QR code.
+- How to configure external music.
+- How to generate the production build.
+- How to deploy the dist folder to Netlify.
+- How to deploy through GitHub to Vercel.
+
+17. DEVELOPMENT APPROACH
+
+Follow these steps:
+
+1. Inspect the existing project and available assets.
+2. Identify the actual baby photograph and original QR code.
+3. Set up the project if necessary.
+4. Create the centralized configuration.
+5. Implement the overall visual design.
+6. Implement the envelope opening animation.
+7. Implement the scratch-to-reveal feature.
+8. Implement event details.
+9. Implement the countdown and scheduled name reveal.
+10. Implement Google Maps, QR code and directions.
+11. Implement external background music controls.
+12. Implement the closing section.
+13. Optimize for mobile and desktop.
+14. Test all interactions.
+15. Run npm run build and resolve any build errors.
+16. Provide deployment instructions.
+
+Do not stop after generating a visual prototype. All buttons, animations, countdowns, scratch interactions, location links and music controls must actually work.
+
+If something cannot be implemented reliably, explain the limitation instead of creating a non-functional placeholder.
+
+FINAL EXPECTATION
+
+I want a polished, premium-quality, interactive digital naming ceremony invitation website.
+
+The overall experience should feel magical:
+
+- Visitors first see a beautiful animated envelope.
+- They open the invitation.
+- They read the parents' invitation.
+- They scratch a golden card to reveal the baby's photograph.
+- They see the naming ceremony date and time.
+- They can view the countdown.
+- At the scheduled time, the baby's name is revealed with a beautiful celebration.
+- They can view the venue, scan the QR code or open Google Maps.
+- They can enjoy optional background music.
+
+Keep the experience elegant, emotional, visually rich and easy to use.
+
+Prioritize design quality, mobile responsiveness, working interactions and performance.
+
+Build the complete working website, not just a design mockup.
